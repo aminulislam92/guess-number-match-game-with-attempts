@@ -202,11 +202,11 @@ const submitFour = (e) => {
     }
   }
   if (numberTwo<numberOne) {
-      hints.innerText=`Smaller than target number!`
+      hints.innerText=`please enter big number!`
       return;
     }
     if (numberTwo>numberOne) {
-      hints.innerText=`Bigger than target number!`
+      hints.innerText=`please small number!`
       return;
     }
 };
