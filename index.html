@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-blue-900">
+
+    <!-- name input form 1 -->
+    <form id="nameInputFormOne" class="bg-white p-4 max-w-110 mx-auto rounded mt-25 shadow grid gap-3">
+        <h1 class="text-center text-3xl font-bold text-gray-600">Number Guessing Game</h1>
+        <div class="grid gap-2">
+            <label for="nameOne" class="text-2xl text-gray-700">Enter your name</label>
+            <input type="text" name="name" id="nameOne" placeholder="Enter your name"
+                class="text-xl ps-4 ring rounded ring-gray-300 focus:outline-none focus:ring-gray-400">
+        </div>
+        <p class="errorMessage text-red-500"></p>
+        <button type="submit"
+            class="bg-blue-500 rounded text-white font-semibold py-2 cursor-pointer hover:bg-blue-600">Submit</button>
+    </form>
+    <!-- end name input form -->
+
+    <!-- number input form 2 -->
+    <form id="nameInputFormTwo" class="hidden bg-white p-4 max-w-110 mx-auto rounded mt-25 shadow grid gap-3">
+        <h2 class="text-center text-3xl font-bold text-gray-600">Number Guessing Game</h2>
+        <h3 id="playerOne" class="text-center text-2xl capitalize text-blue-500 font-semibold">Welcome to player name
+        </h3>
+        <div class="grid gap-2">
+            <label for="numberOne" class="text-2xl text-gray-700">Enter your number</label>
+            <input type="number" name="number" id="numberOne" placeholder="Enter your number"
+                class="text-xl ps-4 ring rounded ring-gray-300 focus:outline-none focus:ring-gray-400">
+        </div>
+        <p class="errorMessage text-red-500"></p>
+        <button type="submit"
+            class="bg-blue-500 rounded text-white font-semibold py-2 cursor-pointer hover:bg-blue-600">Submit</button>
+    </form>
+    <!-- end number input form -->
+
+    <!-- name input form 3-->
+    <form id="nameInputFormThree" class="hidden bg-white p-4 max-w-110 mx-auto rounded mt-25 shadow grid gap-3">
+        <h2 class="text-center text-3xl font-bold text-gray-600">Number Guessing Game</h2>
+        <h3 class="text-center text-2xl capitalize text-blue-500 font-semibold">Welcome to Player Two
+        </h3>
+        <div class="grid gap-2">
+            <label for="nameTwo" class="text-2xl text-gray-700">Enter your name</label>
+            <input type="text" name="nameTwo" id="nameTwo" placeholder="Enter your name"
+                class="text-xl ps-4 ring rounded ring-gray-300 focus:outline-none focus:ring-gray-400">
+        </div>
+        <p class="errorMessage text-red-500"></p>
+        <button type="submit"
+            class="bg-blue-500 rounded text-white font-semibold py-2 cursor-pointer hover:bg-blue-600">Submit</button>
+    </form>
+    <!-- end name2 input form -->
+
+    <!-- number input form 4-->
+    <form id="nameInputFormFour" class="hidden bg-white p-4 max-w-110 mx-auto rounded mt-25 shadow grid gap-3">
+        <h2 class="text-center text-3xl font-bold text-gray-600">Number Guessing Game</h2>
+        <h3 id="playerTwo" class="text-center text-2xl capitalize text-blue-500 font-semibold">Welcome to player name
+        </h3>
+        <div class="grid gap-2">
+            <label for="numberTwo" class="text-2xl text-gray-700">Guess the player one's number</label>
+            <input type="number" name="numberTwo" id="numberTwo" placeholder="Enter your guess number"
+                class="text-xl ps-4 ring rounded ring-gray-300 focus:outline-none focus:ring-gray-400">
+        </div>
+        <p class="errorMessage text-red-500"></p>
+        <button type="submit"
+            class="bg-blue-500 rounded text-white font-semibold py-2 cursor-pointer hover:bg-blue-600">Submit</button>
+        
+            <p class="text-center">Guesses Remaining: <span class="text-red-500 bg-blue-500 px-2 py-px rounded">5</span>
+                chance</p>
+                <p class="text-green-500 px-2 py-1 text-center font-semibold">Hints: <span id="hints"></span></p>
+    </form>
+    <!-- end number2 input form -->
+
+    <div id="win" class="hidden relative text-center bg-[url(https://cdnl.iconscout.com/lottie/premium/thumb/background-lines-animation-gif-download-4718845.gif)] bg-cover bg-no-repeat bg-center bg-white
+        p-4 max-w-110 mx-auto rounded mt-25 shadow grid gap-2">
+        
+
+        
+
+
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
